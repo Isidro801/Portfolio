@@ -34,14 +34,14 @@ const projects = [
         link: "#",
         github: "#",
     },
-     {
-        title:"Deep Blue Tanks",
-        description:"Trabajo final de Grado. Peceras dinámicas donde el usuaro configurará parámetros físicos y químicos siguiendo el manual de cada especie de las profundidades del océano. *Pasando proyecto a REACT y tecnologías modernas",
-        image:"projects/proyecto4.png",
-        tags: ["Javascript, HTML, CSS, PHP, Myql"],
-        link: "#",
-        github: "#",
-    },
+    //  {
+    //     title:"Deep Blue Tanks",
+    //     description:"Trabajo final de Grado. Peceras dinámicas donde el usuaro configurará parámetros físicos y químicos siguiendo el manual de cada especie de las profundidades del océano. *Pasando proyecto a REACT y tecnologías modernas",
+    //     image:"projects/proyecto4.png",
+    //     tags: ["Javascript, HTML, CSS, PHP, Myql"],
+    //     link: "#",
+    //     github: "#",
+    // },
 ]
 
 export const Projects = () => {
@@ -69,7 +69,7 @@ export const Projects = () => {
     </div>
 
     {/* Proyects Grid */}
-    <div className="grid md:grid-cols-2 gap-8">
+    <div className="grid md:grid-cols-1 gap-8">
         {projects.map((project, idx) => (
   <div 
     key={idx} 

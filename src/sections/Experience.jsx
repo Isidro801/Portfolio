@@ -1,6 +1,16 @@
 
 const experiences = [
   {
+    period: "OCT, 2026 — ACTUALIDAD",
+    role: "Analista de seguridad de la información - GRC",
+    company: "Telefónica Innovación Digital",
+    logo:"telefonica.png",
+    description:
+      "Trabajo en el área CISO, donde se realizan tareas de gobierno, riesgo y cumplimiento. He estado involucrado en procesos de assessmet, donde he trabajado con normativa ISO 27001, CRA, ENS y DORA. Realización de informes, excels con los controles de las diferentes normativas y encargado de inventario de la normativa.",
+    technologies: ["Charlas formativas", "Redacción de informes", "Pentesting", "Kali Linux", "Wordpress"],
+    current: true,
+  },
+  {
     period: "JUN, 2025 — SEP, 2025",
     role: "Analista de ciberseguridad",
     company: "Novalock System",
@@ -93,7 +103,7 @@ export const Experience = () => {
             
             {/* LOGO DE FONDO EN LA ESQUINADA CONTRARIA AL TÍTULO */}
             {exp.logo && (
-              <div className={`absolute -top-4 ${idx % 2 === 0 ? "-left-1" : "-right-0.5"} w-36 h-36 pointer-events-none opacity-[0.1] filter contrast-125 z-0`}>
+              <div className={`absolute -top-4 ${idx % 2 === 0 ? "-left-0.2" : "-right-0.5"} w-24 h-36 pointer-events-none opacity-[0.1] filter contrast-125 z-0`}>
                 <img 
                   src={`formation/${exp.logo}`} 
                   alt="" 

@@ -166,6 +166,16 @@ const certs = [
         description: 
         "Redes, mitigación de amenazas, vulnerabilidades, conceptos generales",
     },
+    {
+      category:"grc", 
+      logo:"gemini.webp",
+      inProgress:"yes", 
+      icon: FaCode,
+        title: "Estudio autodidacta de la normativa",
+        subtitle:"CRA, NIS2, DORA, PCI-DSS",
+        description: 
+        "Estudio de manera autodidacta junto a la app Gemini Notebook la normativa: CRA, NIS2, DORA, PCI-DSS. Mi día a día en el trabajo es con ella.",
+    },
     
 ]
 

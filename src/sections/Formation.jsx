@@ -82,7 +82,7 @@ const certs = [
       category:"blueteam",  
       logo:"google.png",
       icon: FaCode,
-      inProgress:"yes", 
+      inProgress:"no", 
       src:"cibersecurity.png",
         title: "Curso Ciberseguridad Google",
         subtitle:"Google - Coursera",
